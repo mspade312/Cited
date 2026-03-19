@@ -1,0 +1,681 @@
+
+/* Class = "UILabel"; text = "APA Short Quotations"; ObjectID = "0LD-rE-rmM"; */
+"0LD-rE-rmM.text" = "Citas cortas APA";
+
+/* Class = "UITextView"; text = "A long quotation is longer than 4 typed lines"; ObjectID = "0d7-u4-3CS"; */
+"0d7-u4-3CS.text" = "Una cita larga tiene más de 4 líneas escritas";
+
+/* Class = "UITextView"; text = "The Abstract should be 150-250 words within 1 paragraph"; ObjectID = "11o-5p-sZJ"; */
+"11o-5p-sZJ.text" = "El resumen debe tener entre 150 y 250 palabras en 1 párrafo";
+
+/* Class = "UILabel"; text = "Label 9"; ObjectID = "19L-Hp-21V"; */
+"19L-Hp-21V.text" = "Label 9";
+
+/* Class = "UILabel"; text = "Set Header To:"; ObjectID = "1aX-4a-9QM"; */
+"1aX-4a-9QM.text" = "Establecer encabezado en:";
+
+/* Class = "UITextView"; text = "Indent the entire quote 1” from the left"; ObjectID = "2Uu-j5-sRO"; */
+"2Uu-j5-sRO.text" = "Sangra toda la cita 1” desde la izquierda";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "2e0-Lk-Fdg"; */
+"2e0-Lk-Fdg.title" = "Item";
+
+/* Class = "UILabel"; text = "MLA Long Quotations"; ObjectID = "2eY-bh-F9p"; */
+"2eY-bh-F9p.text" = "Cotizaciones largas MLA";
+
+/* Class = "UITextView"; text = "Press enter then type your professor’s name (Professor First Last). "; ObjectID = "2i5-tA-Hy2"; */
+"2i5-tA-Hy2.text" = "Presione Enter y luego escriba el nombre de su profesor (Professor First Last).";
+
+/* Class = "UILabel"; text = "APA Title Page Format"; ObjectID = "2la-YD-cB1"; */
+"2la-YD-cB1.text" = "Formato de página de título APA";
+
+/* Class = "UILabel"; text = "APA Paper Format"; ObjectID = "319-ZD-QH7"; */
+"319-ZD-QH7.text" = "Formato de papel APA";
+
+/* Class = "UITextView"; text = "Press enter and type your class information"; ObjectID = "3d9-4j-onj"; */
+"3d9-4j-onj.text" = "Presione enter y escriba la información de su clase";
+
+/* Class = "UITextField"; placeholder = "Feild 1"; ObjectID = "3pk-H8-9om"; */
+"3pk-H8-9om.placeholder" = "Feild 1";
+
+/* Class = "UILabel"; text = "Times New Roman"; ObjectID = "402-nN-Q8b"; */
+"402-nN-Q8b.text" = "Times New Roman";
+
+/* Class = "UILabel"; text = "Set Line Spacing To:"; ObjectID = "421-ad-hZ9"; */
+"421-ad-hZ9.text" = "Establecer el espaciado de línea en:";
+
+/* Class = "UITextView"; text = "Continue with the same header"; ObjectID = "4A9-YX-4qM"; */
+"4A9-YX-4qM.text" = "Continuar con el mismo encabezado";
+
+/* Class = "UILabel"; text = "Set Short Quotations:"; ObjectID = "4Bs-S8-eT1"; */
+"4Bs-S8-eT1.text" = "Establecer citas breves:";
+
+/* Class = "UILabel"; text = "Label 3"; ObjectID = "4Fi-Sd-BWY"; */
+"4Fi-Sd-BWY.text" = "Label 3";
+
+/* Class = "UILabel"; text = "MLA Paper Format"; ObjectID = "4UJ-7P-Rrc"; */
+"4UJ-7P-Rrc.text" = "Formato de papel MLA";
+
+/* Class = "UILabel"; text = "Title of Paper:"; ObjectID = "4cI-8T-Ikn"; */
+"4cI-8T-Ikn.text" = "Título del artículo:";
+
+/* Class = "UILabel"; text = "Top Left Corner:"; ObjectID = "4gl-sV-7dc"; */
+"4gl-sV-7dc.text" = "Esquina superior izquierda:";
+
+/* Class = "UINavigationItem"; title = "Create"; ObjectID = "4w4-Lg-VM4"; */
+"4w4-Lg-VM4.title" = "Crear";
+
+/* Class = "UITextView"; text = "Press enter then type your course name (English Composition I). "; ObjectID = "577-gS-ZQN"; */
+"577-gS-ZQN.text" = "Presione enter y luego escriba el nombre de su curso (Composición en inglés I).";
+
+/* Class = "UILabel"; text = "Paper Title"; ObjectID = "5IP-39-lFL"; */
+"5IP-39-lFL.text" = "Título del trabajo";
+
+/* Class = "UILabel"; text = "Label 7"; ObjectID = "5aK-2h-ohi"; */
+"5aK-2h-ohi.text" = "Label 7";
+
+/* Class = "UILabel"; text = "Set the header in the top right corner with the page number. (After the Title Page)"; ObjectID = "5ct-04-9ZW"; */
+"5ct-04-9ZW.text" = "Coloque el encabezado en la esquina superior derecha con el número de página. (Después de la página de título)";
+
+/* Class = "UITextField"; placeholder = "Feild 8"; ObjectID = "5gv-HT-4Dt"; */
+"5gv-HT-4Dt.placeholder" = "Feild 8";
+
+/* Class = "UILabel"; text = "MLA Short Quotations"; ObjectID = "6Aw-tl-kHC"; */
+"6Aw-tl-kHC.text" = "Citas cortas de MLA";
+
+/* Class = "UINavigationItem"; title = "Multiple Cites"; ObjectID = "6V5-g1-AiG"; */
+"6V5-g1-AiG.title" = "Varias citas";
+
+/* Class = "UITextView"; text = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda."; ObjectID = "6yt-57-EUb"; */
+"6yt-57-EUb.text" = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.";
+
+/* Class = "UILabel"; text = "MLA First Page Format"; ObjectID = "78T-Tp-8Gk"; */
+"78T-Tp-8Gk.text" = "Formato de la primera página de MLA";
+
+/* Class = "UITextView"; text = "Indent 1/2” only the lines after the first line of the citation"; ObjectID = "84g-0z-TjN"; */
+"84g-0z-TjN.text" = "Sangría de 1/2” solo las líneas después de la primera línea de la cita";
+
+/* Class = "UILabel"; text = "Set Long Quotations:"; ObjectID = "AQQ-Zz-kcd"; */
+"AQQ-Zz-kcd.text" = "Establecer citas largas:";
+
+/* Class = "UINavigationItem"; title = "Reference"; ObjectID = "AcO-SX-cDi"; */
+"AcO-SX-cDi.title" = "Referencia";
+
+/* Class = "UILabel"; text = "Set Abstract Page:"; ObjectID = "B4x-oZ-XSC"; */
+"B4x-oZ-XSC.text" = "Establecer página abstracta:";
+
+/* Class = "UILabel"; text = "Double Spaced"; ObjectID = "Bhu-vK-hBy"; */
+"Bhu-vK-hBy.text" = "Doble espacio";
+
+/* Class = "UILabel"; text = "Label 8"; ObjectID = "CPI-ba-rQv"; */
+"CPI-ba-rQv.text" = "Label 8";
+
+/* Class = "UILabel"; text = "00/00/0000"; ObjectID = "DG3-53-d9H"; */
+"DG3-53-d9H.text" = "00/00/0000";
+
+/* Class = "UINavigationItem"; title = "MLA Short Quotations"; ObjectID = "DLp-dI-CC8"; */
+"DLp-dI-CC8.title" = "Citas cortas de MLA";
+
+/* Class = "UILabel"; text = "Label 2"; ObjectID = "Dty-ga-G5l"; */
+"Dty-ga-G5l.text" = "Label 2";
+
+/* Class = "UILabel"; text = "Set Header To:"; ObjectID = "EcC-8r-VvM"; */
+"EcC-8r-VvM.text" = "Establecer encabezado en:";
+
+/* Class = "UILabel"; text = "Chicago Reference Page"; ObjectID = "EiH-SC-uh5"; */
+"EiH-SC-uh5.text" = "Página de referencia de Chicago";
+
+/* Class = "UITextView"; text = "References should be single spaces"; ObjectID = "EkN-NN-Xz6"; */
+"EkN-NN-Xz6.text" = "Las referencias deben ser espacios simples";
+
+/* Class = "UITextView"; text = "Press enter again after the date"; ObjectID = "Elm-JR-TkN"; */
+"Elm-JR-TkN.text" = "Presione enter nuevamente después de la fecha";
+
+/* Class = "UITextView"; text = "After the final quotation give the author’s last name and page number inside parenthesis. “this is my quote” (Last Name Page #)"; ObjectID = "FK4-US-BeD"; */
+"FK4-US-BeD.text" = "Después de la cita final, escriba el apellido del autor y el número de página entre paréntesis. “Esta es mi cita” (Apellido # de página)";
+
+/* Class = "UILabel"; text = "Set Font Size To:"; ObjectID = "Fa7-BT-Zsl"; */
+"Fa7-BT-Zsl.text" = "Establecer tamaño de fuente en:";
+
+/* Class = "UITextView"; text = "Begin your paper in the top left corner with your name (First Last). "; ObjectID = "Fcs-yq-63c"; */
+"Fcs-yq-63c.text" = "Comience su papel en la esquina superior izquierda con su nombre (primer apellido).";
+
+/* Class = "UINavigationItem"; title = "InPro"; ObjectID = "FpH-As-edW"; */
+"FpH-As-edW.title" = "InPro";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "Fta-kR-TtV"; */
+"Fta-kR-TtV.text" = "Title";
+
+/* Class = "UITextField"; placeholder = "Feild 6"; ObjectID = "G4d-pv-zr3"; */
+"G4d-pv-zr3.placeholder" = "Feild 6";
+
+/* Class = "UITextView"; text = "Short quotations should include the Author’s last name, year of publication, and page number."; ObjectID = "GCi-Ve-y4H"; */
+"GCi-Ve-y4H.text" = "Las citas breves deben incluir el apellido del autor, el año de publicación y el número de página.";
+
+/* Class = "UITabBarItem"; title = "SIngle Cite"; ObjectID = "GKz-9m-kWf"; */
+"GKz-9m-kWf.title" = "Cita simple";
+
+/* Class = "UITextView"; text = "Begin the quotation by pressing enter "; ObjectID = "GaQ-O9-xzC"; */
+"GaQ-O9-xzC.text" = "Comience la cotización presionando enter";
+
+/* Class = "UISegmentedControl"; GaR-Me-Zdc.segmentTitles[0] = "MLA"; ObjectID = "GaR-Me-Zdc"; */
+"GaR-Me-Zdc.segmentTitles[0]" = "MLA";
+
+/* Class = "UISegmentedControl"; GaR-Me-Zdc.segmentTitles[1] = "APA"; ObjectID = "GaR-Me-Zdc"; */
+"GaR-Me-Zdc.segmentTitles[1]" = "APA";
+
+/* Class = "UISegmentedControl"; GaR-Me-Zdc.segmentTitles[2] = "Chicago"; ObjectID = "GaR-Me-Zdc"; */
+"GaR-Me-Zdc.segmentTitles[2]" = "Chicago";
+
+/* Class = "UITextView"; text = "Long Quotations are 40 words or more."; ObjectID = "GiA-WE-PRU"; */
+"GiA-WE-PRU.text" = "Las citas largas tienen 40 palabras o más.";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "H2B-hZ-SWc"; */
+"H2B-hZ-SWc.text" = "Title";
+
+/* Class = "UINavigationItem"; title = "Settings"; ObjectID = "H6b-5C-RHg"; */
+"H6b-5C-RHg.title" = "Configuraciones";
+
+/* Class = "UILabel"; text = "Set Font Size To:"; ObjectID = "HD1-iZ-Ula"; */
+"HD1-iZ-Ula.text" = "Establecer tamaño de fuente en:";
+
+/* Class = "UILabel"; text = "Set Font Size To:"; ObjectID = "Hrv-77-gXk"; */
+"Hrv-77-gXk.text" = "Establecer tamaño de fuente en:";
+
+/* Class = "UILabel"; text = "Label 3"; ObjectID = "INL-Na-seq"; */
+"INL-Na-seq.text" = "Label 3";
+
+/* Class = "UITextView"; text = "Continue with the same header"; ObjectID = "IV8-f4-H1B"; */
+"IV8-f4-H1B.text" = "Continuar con el mismo encabezado";
+
+/* Class = "UINavigationItem"; title = "Preview"; ObjectID = "J05-AP-Nel"; */
+"J05-AP-Nel.title" = "Avance";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "JIl-r5-cgK"; */
+"JIl-r5-cgK.text" = "Label";
+
+/* Class = "UITextView"; text = "After the header is set begin the title of the paper in centered alignment."; ObjectID = "JXZ-wA-Dad"; */
+"JXZ-wA-Dad.text" = "Una vez configurado el encabezado, comience el título del artículo en alineación centrada.";
+
+/* Class = "UITextView"; text = "Reset line spacing to single-spaced"; ObjectID = "Jy4-Qe-1CD"; */
+"Jy4-Qe-1CD.text" = "Restablecer el espaciado de línea a un solo espacio";
+
+/* Class = "UILabel"; text = "Label 7"; ObjectID = "KZd-GG-pNV"; */
+"KZd-GG-pNV.text" = "Label 7";
+
+/* Class = "UILabel"; text = "Set Font Type To:"; ObjectID = "Kbc-5E-Ngw"; */
+"Kbc-5E-Ngw.text" = "Establecer el tipo de fuente en:";
+
+/* Class = "UILabel"; text = "Set Work Cited:"; ObjectID = "Kdd-Lf-tEU"; */
+"Kdd-Lf-tEU.text" = "Establecer trabajo citado:";
+
+/* Class = "UINavigationItem"; title = "APA Abstract Page"; ObjectID = "L1x-sc-rl8"; */
+"L1x-sc-rl8.title" = "Página de resumen de la APA";
+
+/* Class = "UINavigationItem"; title = "MLA Work Cited"; ObjectID = "L30-xE-11N"; */
+"L30-xE-11N.title" = "Trabajo de MLA citado";
+
+/* Class = "UITextView"; text = "Long Quotations should be indented 1/2” from the left."; ObjectID = "LJw-96-oAj"; */
+"LJw-96-oAj.text" = "Las citas largas deben tener una sangría de 1/2 ”de la izquierda.";
+
+/* Class = "UILabel"; text = "Label 6"; ObjectID = "LbG-SU-IFw"; */
+"LbG-SU-IFw.text" = "Label 6";
+
+/* Class = "UITextView"; text = "Begin title 1/3 the way down the page"; ObjectID = "M7E-g3-6Ls"; */
+"M7E-g3-6Ls.text" = "Comience el título 1/3 hacia abajo en la página";
+
+/* Class = "UITextView"; text = "Press enter and type the Author’s Name (First Last)."; ObjectID = "MLy-yA-hUY"; */
+"MLy-yA-hUY.text" = "Presione enter y escriba el nombre del autor (primer apellido).";
+
+/* Class = "UISegmentedControl"; MYn-xT-UgJ.segmentTitles[0] = "MLA"; ObjectID = "MYn-xT-UgJ"; */
+"MYn-xT-UgJ.segmentTitles[0]" = "MLA";
+
+/* Class = "UISegmentedControl"; MYn-xT-UgJ.segmentTitles[1] = "APA"; ObjectID = "MYn-xT-UgJ"; */
+"MYn-xT-UgJ.segmentTitles[1]" = "APA";
+
+/* Class = "UISegmentedControl"; MYn-xT-UgJ.segmentTitles[2] = "Chicago"; ObjectID = "MYn-xT-UgJ"; */
+"MYn-xT-UgJ.segmentTitles[2]" = "Chicago";
+
+/* Class = "UITextView"; text = "Punctuation should appear after the parenthesis. “this is my quote” (Last Name Page #)."; ObjectID = "Mtp-pk-r3l"; */
+"Mtp-pk-r3l.text" = "La puntuación debe aparecer después del paréntesis. “Esta es mi cita” (Apellido Número de página).";
+
+/* Class = "UILabel"; text = "Set Font Type To:"; ObjectID = "N8t-RU-S4f"; */
+"N8t-RU-S4f.text" = "Establecer el tipo de fuente en:";
+
+/* Class = "UITextView"; text = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda."; ObjectID = "Nge-Vx-2gS"; */
+"Nge-Vx-2gS.text" = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.";
+
+/* Class = "UILabel"; text = "Double Spaced"; ObjectID = "NtA-Wo-s7C"; */
+"NtA-Wo-s7C.text" = "Doble espacio";
+
+/* Class = "UITextField"; placeholder = "Feild 9"; ObjectID = "OPO-8f-cHh"; */
+"OPO-8f-cHh.placeholder" = "Feild 9";
+
+/* Class = "UITextView"; text = "A quotation with 5 or more lines should be blocked"; ObjectID = "PDB-aT-beo"; */
+"PDB-aT-beo.text" = "Una cotización con 5 o más líneas debe bloquearse";
+
+/* Class = "UINavigationItem"; title = "APA Long Quotations"; ObjectID = "PHc-9B-4zI"; */
+"PHc-9B-4zI.title" = "Cotizaciones largas APA";
+
+/* Class = "UITextView"; text = "Title the page Work Cited in centered alignment"; ObjectID = "PZr-ow-Foc"; */
+"PZr-ow-Foc.text" = "Título de la página Trabajo citado en alineación centrada";
+
+/* Class = "UILabel"; text = "Label 5"; ObjectID = "QN8-uK-Y5U"; */
+"QN8-uK-Y5U.text" = "Label 5";
+
+/* Class = "UILabel"; text = "1\""; ObjectID = "Qfz-kD-PoT"; */
+"Qfz-kD-PoT.text" = "1\"";
+
+/* Class = "UILabel"; text = "12 pt."; ObjectID = "Qhb-CE-aph"; */
+"Qhb-CE-aph.text" = "12 pt.";
+
+/* Class = "UINavigationItem"; title = "Chicago Paper Fomat"; ObjectID = "Qqt-FX-ecW"; */
+"Qqt-FX-ecW.title" = "Chicago Paper Fomat";
+
+/* Class = "UITextField"; placeholder = "Research Paper Title"; ObjectID = "R3o-eX-CAI"; */
+"R3o-eX-CAI.placeholder" = "Título del artículo de investigación";
+
+/* Class = "UITextView"; text = "Do not include the quotation marks."; ObjectID = "RIX-E7-Qkt"; */
+"RIX-E7-Qkt.text" = "No incluya las comillas.";
+
+/* Class = "UINavigationItem"; title = "APA Paper Fomat"; ObjectID = "RJO-de-8vD"; */
+"RJO-de-8vD.title" = "Formato de papel APA";
+
+/* Class = "UITextView"; text = "Enclose quotations with double quotation marks. “this is my quote”"; ObjectID = "RQU-95-cBB"; */
+"RQU-95-cBB.text" = "Incluya las citas con comillas dobles. “esta es mi cita”";
+
+/* Class = "UILabel"; text = "Chicago Title Page Format"; ObjectID = "RZc-sb-MPH"; */
+"RZc-sb-MPH.text" = "Formato de la página de título de Chicago";
+
+/* Class = "UILabel"; text = "Label 8"; ObjectID = "SLI-5M-fBl"; */
+"SLI-5M-fBl.text" = "Label 8";
+
+/* Class = "UINavigationItem"; title = "Chicago Reference Page Format"; ObjectID = "SqZ-NK-Opv"; */
+"SqZ-NK-Opv.title" = "Formato de la página de referencia de Chicago";
+
+/* Class = "UILabel"; text = "Label 1"; ObjectID = "SwJ-y9-wDf"; */
+"SwJ-y9-wDf.text" = "Label 1";
+
+/* Class = "UITextView"; text = "Begin Work Cited on a new page"; ObjectID = "Swu-bz-U3e"; */
+"Swu-bz-U3e.text" = "Comenzar el trabajo citado en una página nueva";
+
+/* Class = "UILabel"; text = "Set Short Quotations:"; ObjectID = "TPu-8c-utM"; */
+"TPu-8c-utM.text" = "Establecer citas breves:";
+
+/* Class = "UINavigationItem"; title = "Preview"; ObjectID = "U0S-fL-Aof"; */
+"U0S-fL-Aof.title" = "Avance";
+
+/* Class = "UILabel"; text = "Label 2"; ObjectID = "U5N-kF-MhA"; */
+"U5N-kF-MhA.text" = "Label 2";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "UHc-DS-A3f"; */
+"UHc-DS-A3f.title" = "Item";
+
+/* Class = "UILabel"; text = "12 pt."; ObjectID = "USU-Z8-Xfh"; */
+"USU-Z8-Xfh.text" = "12 pt.";
+
+/* Class = "UILabel"; text = "Set Page Header To:"; ObjectID = "UYb-HG-7w6"; */
+"UYb-HG-7w6.text" = "Establecer encabezado de página en:";
+
+/* Class = "UITextView"; text = "Set the title of the paper in the top left of the header"; ObjectID = "UpD-Ct-C5r"; */
+"UpD-Ct-C5r.text" = "Establezca el título del artículo en la parte superior izquierda del encabezado";
+
+/* Class = "UINavigationItem"; title = "APA Reference List"; ObjectID = "UrW-XB-gVK"; */
+"UrW-XB-gVK.title" = "Lista de referencia APA";
+
+/* Class = "UILabel"; text = "1\""; ObjectID = "V2a-6d-lud"; */
+"V2a-6d-lud.text" = "1\"";
+
+/* Class = "UILabel"; text = "Set Short Quotations:"; ObjectID = "VAF-Fj-hFa"; */
+"VAF-Fj-hFa.text" = "Establecer citas breves:";
+
+/* Class = "UITabBarItem"; title = "Multiple Cites"; ObjectID = "VGZ-zg-TIa"; */
+"VGZ-zg-TIa.title" = "Varias citas";
+
+/* Class = "UITextView"; text = "Type the title in Title Case format (The Title of My Paper)."; ObjectID = "Vfi-fe-qNa"; */
+"Vfi-fe-qNa.text" = "Escriba el título en formato de caso de título (El título de mi artículo).";
+
+/* Class = "UITextField"; placeholder = "Feild 3"; ObjectID = "Vtx-gm-beV"; */
+"Vtx-gm-beV.placeholder" = "Feild 3";
+
+/* Class = "UINavigationItem"; title = "APA Page Header"; ObjectID = "Vx7-If-Xil"; */
+"Vx7-If-Xil.title" = "Encabezado de página APA";
+
+/* Class = "UITextView"; text = "Indent blocked quote 0.5 inches and should be single spaced"; ObjectID = "Vxd-o4-86r"; */
+"Vxd-o4-86r.text" = "Sangría bloqueada cotización 0,5 pulgadas y debe ser a espacio sencillo";
+
+/* Class = "UITextView"; text = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda."; ObjectID = "WKw-yQ-lzV"; */
+"WKw-yQ-lzV.text" = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.";
+
+/* Class = "UITextField"; placeholder = "Feild 4"; ObjectID = "WSz-Lt-tTc"; */
+"WSz-Lt-tTc.placeholder" = "Feild 4";
+
+/* Class = "UITextView"; text = "Between references should be double spaced"; ObjectID = "WoN-NY-KsV"; */
+"WoN-NY-KsV.text" = "Entre las referencias deben estar a doble espacio.";
+
+/* Class = "UILabel"; text = "Set Work Cited:"; ObjectID = "WtW-xm-uGM"; */
+"WtW-xm-uGM.text" = "Establecer trabajo citado:";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "XHD-Rt-fir"; */
+"XHD-Rt-fir.title" = "Item";
+
+/* Class = "UITabBarItem"; title = "Journal"; ObjectID = "XRH-hA-cIn"; */
+"XRH-hA-cIn.title" = "Diario";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "XkJ-6S-QCO"; */
+"XkJ-6S-QCO.title" = "Item";
+
+/* Class = "UINavigationItem"; title = "MLA Long Quotations"; ObjectID = "YQ3-Ar-3jW"; */
+"YQ3-Ar-3jW.title" = "Cotizaciones largas MLA";
+
+/* Class = "UINavigationItem"; title = "APA Title Page"; ObjectID = "YYm-4H-AWW"; */
+"YYm-4H-AWW.title" = "Página de título de la APA";
+
+/* Class = "UILabel"; text = "Label 1"; ObjectID = "Yua-xt-bgO"; */
+"Yua-xt-bgO.text" = "Label 1";
+
+/* Class = "UILabel"; text = "Set the header in the top right corner with your last name followed by the page number."; ObjectID = "a6E-bk-3Ec"; */
+"a6E-bk-3Ec.text" = "Establezca el encabezado en la esquina superior derecha con su apellido seguido del número de página.";
+
+/* Class = "UITextView"; text = "Begin the Reference List on a new page"; ObjectID = "aAU-0l-BEW"; */
+"aAU-0l-BEW.text" = "Comience la lista de referencias en una página nueva";
+
+/* Class = "UINavigationItem"; title = "Paper Title"; ObjectID = "aBS-0M-eoA"; */
+"aBS-0M-eoA.title" = "Título del trabajo";
+
+/* Class = "UILabel"; text = "Label 5"; ObjectID = "aQ9-Lm-Joy"; */
+"aQ9-Lm-Joy.text" = "Label 5";
+
+/* Class = "UINavigationItem"; title = "Chicago Title Page Format"; ObjectID = "bHT-7q-h1c"; */
+"bHT-7q-h1c.title" = "Formato de la página de título de Chicago";
+
+/* Class = "UINavigationItem"; title = "MLA First Page Format"; ObjectID = "bRQ-ji-Zy5"; */
+"bRQ-ji-Zy5.title" = "Formato de la primera página de MLA";
+
+/* Class = "UILabel"; text = "Set Line Spacing To:"; ObjectID = "biu-Fb-Xs0"; */
+"biu-Fb-Xs0.text" = "Establecer el espaciado de línea en:";
+
+/* Class = "UITextView"; text = "Set the page number to the top right of the header"; ObjectID = "cBV-DW-oqU"; */
+"cBV-DW-oqU.text" = "Establecer el número de página en la parte superior derecha del encabezado";
+
+/* Class = "UITextView"; text = "Press enter and then type the institutional affiliation. (My University)"; ObjectID = "cL8-Vr-tuE"; */
+"cL8-Vr-tuE.text" = "Presione enter y luego escriba la afiliación institucional. (Mi universidad)";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "ct9-9m-6Ra"; */
+"ct9-9m-6Ra.text" = "Title";
+
+/* Class = "UILabel"; text = "Chicago Paper Format"; ObjectID = "cxL-pp-0Zz"; */
+"cxL-pp-0Zz.text" = "Formato de papel de Chicago";
+
+/* Class = "UILabel"; text = "Label 4"; ObjectID = "d7y-N1-gwZ"; */
+"d7y-N1-gwZ.text" = "Label 4";
+
+/* Class = "UILabel"; text = "Set Reference List:"; ObjectID = "dJm-iK-b5w"; */
+"dJm-iK-b5w.text" = "Establecer lista de referencia:";
+
+/* Class = "UILabel"; text = "Label 9"; ObjectID = "dYm-X0-w3x"; */
+"dYm-X0-w3x.text" = "Label 9";
+
+/* Class = "UILabel"; text = "Times New Roman"; ObjectID = "ddi-3F-vWB"; */
+"ddi-3F-vWB.text" = "Times New Roman";
+
+/* Class = "UITextView"; text = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda."; ObjectID = "dfW-eS-7vd"; */
+"dfW-eS-7vd.text" = "Lorem ipsum dolor sit er elit lamet, consectetaur cillium adipisicing pecu, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum. Nam liber te conscient to factor tum poen legum odioque civiuda.";
+
+/* Class = "UITextField"; placeholder = "Feild 6"; ObjectID = "doB-5f-7So"; */
+"doB-5f-7So.placeholder" = "Feild 6";
+
+/* Class = "UITextField"; placeholder = "Feild 7"; ObjectID = "dxo-04-fra"; */
+"dxo-04-fra.placeholder" = "Feild 7";
+
+/* Class = "UILabel"; text = "Set Margins To:"; ObjectID = "e57-vk-NQi"; */
+"e57-vk-NQi.text" = "Establecer márgenes en:";
+
+/* Class = "UITextField"; placeholder = "Feild 5"; ObjectID = "e8o-V3-iWK"; */
+"e8o-V3-iWK.placeholder" = "Feild 5";
+
+/* Class = "UITextField"; placeholder = "Feild 5"; ObjectID = "eFW-Mb-4Su"; */
+"eFW-Mb-4Su.placeholder" = "Feild 5";
+
+/* Class = "UITextField"; placeholder = "Feild 1"; ObjectID = "ekb-2Q-seN"; */
+"ekb-2Q-seN.placeholder" = "Feild 1";
+
+/* Class = "UILabel"; text = "Set Top Left Corner:"; ObjectID = "f9A-KV-coV"; */
+"f9A-KV-coV.text" = "Establecer esquina superior izquierda:";
+
+/* Class = "UINavigationItem"; title = "Edit Cite"; ObjectID = "fLE-m8-lpT"; */
+"fLE-m8-lpT.title" = "Editar cita";
+
+/* Class = "UILabel"; text = "APA Reference List"; ObjectID = "fOW-18-Th9"; */
+"fOW-18-Th9.text" = "Lista de referencia APA";
+
+/* Class = "UITextView"; text = "Short Quotations are less than 40 words"; ObjectID = "fOv-4e-3gu"; */
+"fOv-4e-3gu.text" = "Las citas breves tienen menos de 40 palabras";
+
+/* Class = "UILabel"; text = "Set Line Spacing To:"; ObjectID = "fRQ-YE-wTc"; */
+"fRQ-YE-wTc.text" = "Establecer el espaciado de línea en:";
+
+/* Class = "UITextView"; text = "Title the page “References” in centered alignment"; ObjectID = "ffp-Dp-0ia"; */
+"ffp-Dp-0ia.text" = "Título de la página “Referencias” en alineación centrada";
+
+/* Class = "UITextField"; placeholder = "Feild 9"; ObjectID = "g1C-iG-vMo"; */
+"g1C-iG-vMo.placeholder" = "Feild 9";
+
+/* Class = "UITextView"; text = "Be sure this adjusted header is only for the first page."; ObjectID = "gJi-D3-f7o"; */
+"gJi-D3-f7o.text" = "Asegúrese de que este encabezado ajustado sea solo para la primera página.";
+
+/* Class = "UITextView"; text = "Title top of paper “References” or “Bibliography”"; ObjectID = "gRM-7D-19l"; */
+"gRM-7D-19l.text" = "Título superior del papel “Referencias” o “Bibliografía”";
+
+/* Class = "UILabel"; text = "12 pt."; ObjectID = "gjm-sP-qyL"; */
+"gjm-sP-qyL.text" = "12 pt.";
+
+/* Class = "UITextField"; placeholder = "Paper Name"; ObjectID = "gmz-wm-xDL"; */
+"gmz-wm-xDL.placeholder" = "Nombre del papel";
+
+/* Class = "UITextView"; text = "Press enter 2x"; ObjectID = "gpc-Ri-EpS"; */
+"gpc-Ri-EpS.text" = "Presione enter 2x";
+
+/* Class = "UITextField"; placeholder = "Feild 7"; ObjectID = "gwC-JK-ovs"; */
+"gwC-JK-ovs.placeholder" = "Feild 7";
+
+/* Class = "UITextField"; placeholder = "Feild 4"; ObjectID = "i1o-JS-Pch"; */
+"i1o-JS-Pch.placeholder" = "Feild 4";
+
+/* Class = "UILabel"; text = "Label"; ObjectID = "iOI-Dy-mxi"; */
+"iOI-Dy-mxi.text" = "Label";
+
+/* Class = "UITextField"; placeholder = "Feild 2"; ObjectID = "iPU-nQ-WtU"; */
+"iPU-nQ-WtU.placeholder" = "Feild 2";
+
+/* Class = "UINavigationItem"; title = "Add Paper"; ObjectID = "iWS-mt-cu9"; */
+"iWS-mt-cu9.title" = "Agregar papel";
+
+/* Class = "UITextView"; text = "The title should be in all capital letters "; ObjectID = "ifG-3f-R72"; */
+"ifG-3f-R72.text" = "El título debe estar en letras mayúsculas.";
+
+/* Class = "UITextView"; text = "End the quote with the author’s last name and page number after the punctuation. (Last Name Page #)"; ObjectID = "iwV-MC-oIG"; */
+"iwV-MC-oIG.text" = "Termine la cita con el apellido del autor y el número de página después de la puntuación. (Apellido # de página)";
+
+/* Class = "UILabel"; text = "Set Font Type To:"; ObjectID = "iwn-5j-8Yo"; */
+"iwn-5j-8Yo.text" = "Establecer el tipo de fuente en:";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "ixh-Zp-MNF"; */
+"ixh-Zp-MNF.title" = "Item";
+
+/* Class = "UITextField"; placeholder = "Feild 3"; ObjectID = "jHy-dw-28q"; */
+"jHy-dw-28q.placeholder" = "Feild 3";
+
+/* Class = "UISegmentedControl"; jZ5-3T-p5O.segmentTitles[0] = "MLA"; ObjectID = "jZ5-3T-p5O"; */
+"jZ5-3T-p5O.segmentTitles[0]" = "MLA";
+
+/* Class = "UISegmentedControl"; jZ5-3T-p5O.segmentTitles[1] = "APA"; ObjectID = "jZ5-3T-p5O"; */
+"jZ5-3T-p5O.segmentTitles[1]" = "APA";
+
+/* Class = "UISegmentedControl"; jZ5-3T-p5O.segmentTitles[2] = "Chicago"; ObjectID = "jZ5-3T-p5O"; */
+"jZ5-3T-p5O.segmentTitles[2]" = "Chicago";
+
+/* Class = "UITextView"; text = "The title of the paper should be typed in Title Case format not in all caps like the page header.\n(The Title of My Paper)\n"; ObjectID = "jiw-Be-5yt"; */
+"jiw-Be-5yt.text" = "El título del artículo debe escribirse en formato de caso de título y no en mayúsculas como el encabezado de la página. \n (El título de mi artículo) \n";
+
+/* Class = "UILabel"; text = "Double Spaced"; ObjectID = "jkd-Z3-fJE"; */
+"jkd-Z3-fJE.text" = "Doble espacio";
+
+/* Class = "UITextView"; text = "Set Your Name 2/3 the way down the page"; ObjectID = "jsp-1u-Tdr"; */
+"jsp-1u-Tdr.text" = "Configure su nombre 2/3 hacia abajo en la página";
+
+/* Class = "UILabel"; text = "Set Long Quotations:"; ObjectID = "lBt-1m-QuJ"; */
+"lBt-1m-QuJ.text" = "Establecer citas largas:";
+
+/* Class = "UILabel"; text = "1\""; ObjectID = "lGo-cU-b7I"; */
+"lGo-cU-b7I.text" = "1\"";
+
+/* Class = "UILabel"; text = "Title"; ObjectID = "lwe-S9-fJl"; */
+"lwe-S9-fJl.text" = "Title";
+
+/* Class = "UITextView"; text = "Indent 1/2” only the lines after the first line of the citation"; ObjectID = "m8J-92-tDI"; */
+"m8J-92-tDI.text" = "Sangría de 1/2 ”solo las líneas después de la primera línea de la cita";
+
+/* Class = "UILabel"; text = "Chicago Block Quotations"; ObjectID = "mAY-4s-atL"; */
+"mAY-4s-atL.text" = "Cotizaciones de Chicago Block";
+
+/* Class = "UILabel"; text = "Set Margins To:"; ObjectID = "mFs-3l-S8K"; */
+"mFs-3l-S8K.text" = "Establecer márgenes en:";
+
+/* Class = "UILabel"; text = "Set Margins To:"; ObjectID = "mfL-L0-rvj"; */
+"mfL-L0-rvj.text" = "Establecer márgenes en:";
+
+/* Class = "UITextView"; text = "A short quotation is shorter than 3 to 4 typed lines"; ObjectID = "nfm-OQ-qah"; */
+"nfm-OQ-qah.text" = "Una cita corta tiene menos de 3 a 4 líneas escritas";
+
+/* Class = "UITextView"; text = "Do not indent the first line."; ObjectID = "o4Y-TG-jT4"; */
+"o4Y-TG-jT4.text" = "No sangra la primera línea.";
+
+/* Class = "UINavigationItem"; title = "Chicago Block Quotations"; ObjectID = "ooE-cE-7nC"; */
+"ooE-cE-7nC.title" = "Cotizaciones de Chicago Block";
+
+/* Class = "UILabel"; text = "Set a page header at the top of every page"; ObjectID = "oy5-Vi-Yk6"; */
+"oy5-Vi-Yk6.text" = "Establecer un encabezado de página en la parte superior de cada página";
+
+/* Class = "UITextField"; placeholder = "Feild 2"; ObjectID = "ozO-jx-wUo"; */
+"ozO-jx-wUo.placeholder" = "Feild 2";
+
+/* Class = "UINavigationItem"; title = "MLA Paper Fomat"; ObjectID = "pNt-Xn-yI1"; */
+"pNt-Xn-yI1.title" = "Formato de papel MLA";
+
+/* Class = "UITextView"; text = "Punctuation should appear after the parenthesis. “this is my quote” (Last Name, Year, p. Page #)."; ObjectID = "pgx-ak-IK4"; */
+"pgx-ak-IK4.text" = "La puntuación debe aparecer después del paréntesis. “Esta es mi cita” (Apellido, Año, p. Nº de página).";
+
+/* Class = "UITextView"; text = "Adjust back to left alignment and press enter."; ObjectID = "pky-IN-plT"; */
+"pky-IN-plT.text" = "Regrese a la alineación izquierda y presione enter.";
+
+/* Class = "UITextView"; text = "Align the title to Center"; ObjectID = "q6v-iz-AdW"; */
+"q6v-iz-AdW.text" = "Alinear el título al centro";
+
+/* Class = "UITextField"; placeholder = "Research Paper Title"; ObjectID = "qNs-TP-6fS"; */
+"qNs-TP-6fS.placeholder" = "Título del artículo de investigación";
+
+/* Class = "UILabel"; text = "MLA Work Cited"; ObjectID = "qR4-xh-sRk"; */
+"qR4-xh-sRk.text" = "Trabajo de MLA citado";
+
+/* Class = "UINavigationItem"; title = "APA Short Quotations"; ObjectID = "rKV-bj-HpS"; */
+"rKV-bj-HpS.title" = "Citas cortas APA";
+
+/* Class = "UITextView"; text = "Begin by adjusting the Page Header to include the title of your paper. (TITLE OF PAPER)"; ObjectID = "rXD-Cc-mvf"; */
+"rXD-Cc-mvf.text" = "Comience ajustando el encabezado de la página para incluir el título de su artículo. (TÍTULO DEL ARTÍCULO)";
+
+/* Class = "UILabel"; text = "APA Long Quotations"; ObjectID = "rgd-75-Jy4"; */
+"rgd-75-Jy4.text" = "Cotizaciones largas APA";
+
+/* Class = "UILabel"; text = "Label 6"; ObjectID = "rnI-kO-m1p"; */
+"rnI-kO-m1p.text" = "Label 6";
+
+/* Class = "UITextView"; text = "Do not enclose with quotation marks"; ObjectID = "ryC-Xl-owA"; */
+"ryC-Xl-owA.text" = "No entre comillas";
+
+/* Class = "UINavigationItem"; title = "Create"; ObjectID = "sBg-eD-OY3"; */
+"sBg-eD-OY3.title" = "Crear";
+
+/* Class = "UITextField"; placeholder = "Feild 8"; ObjectID = "sVE-K7-Abs"; */
+"sVE-K7-Abs.placeholder" = "Feild 8";
+
+/* Class = "UILabel"; text = "APA Page Header Format"; ObjectID = "sWb-Id-enx"; */
+"sWb-Id-enx.text" = "Formato de encabezado de página APA";
+
+/* Class = "UITextView"; text = "Set the text alignment to center"; ObjectID = "sWk-Ob-YuG"; */
+"sWk-Ob-YuG.text" = "Establecer la alineación del texto en el centro";
+
+/* Class = "UITextView"; text = "Set Text Alignment to Center"; ObjectID = "sbC-by-dUX"; */
+"sbC-by-dUX.text" = "Establecer la alineación del texto en el centro";
+
+/* Class = "UILabel"; text = "Label 4"; ObjectID = "scb-Ph-z6C"; */
+"scb-Ph-z6C.text" = "Label 4";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "sgw-Xi-sum"; */
+"sgw-Xi-sum.title" = "Item";
+
+/* Class = "UITextView"; text = "Continue line spacing as double-spaced"; ObjectID = "tLX-II-887"; */
+"tLX-II-887.text" = "Continuar el espaciado de línea como a doble espacio";
+
+/* Class = "UITextView"; text = "Position the title of the paper half way in the upper half of the page."; ObjectID = "tqi-IP-SUl"; */
+"tqi-IP-SUl.text" = "Coloque el título del artículo a la mitad de la mitad superior de la página.";
+
+/* Class = "UITextView"; text = "Press enter then type the date (12 March 2013)."; ObjectID = "trJ-TL-7IG"; */
+"trJ-TL-7IG.text" = "Presione enter y luego escriba la fecha (12 de marzo de 2013).";
+
+/* Class = "UITextView"; text = "Enclose quotations with double quotation marks. “this is my quote”"; ObjectID = "uHu-BA-IJ3"; */
+"uHu-BA-IJ3.text" = "Incluya las citas con comillas dobles. “esta es mi cita”";
+
+/* Class = "UIBarButtonItem"; title = "Item"; ObjectID = "uOv-r2-l5N"; */
+"uOv-r2-l5N.title" = "Item";
+
+/* Class = "UILabel"; text = "Adjust First Page Header To:"; ObjectID = "uUv-Rh-BpM"; */
+"uUv-Rh-BpM.text" = "Ajustar el encabezado de la primera página a:";
+
+/* Class = "UILabel"; text = "Subtitle"; ObjectID = "ujr-Fl-6fM"; */
+"ujr-Fl-6fM.text" = "Subtitle";
+
+/* Class = "UITextView"; text = "Begin in centered alignment and type the word “Abstract”."; ObjectID = "v60-KL-Qxc"; */
+"v60-KL-Qxc.text" = "Comience en alineación centrada y escriba la palabra “Abstracta”.";
+
+/* Class = "UINavigationItem"; title = "Remove Ads"; ObjectID = "vLc-7k-GLj"; */
+"vLc-7k-GLj.title" = "Quitar anuncios";
+
+/* Class = "UILabel"; text = "APA Abstract Page Format"; ObjectID = "vai-ok-ohb"; */
+"vai-ok-ohb.text" = "Formato de página de resumen APA";
+
+/* Class = "UITextView"; text = "Add the reference after the punctuation. (Last Name Page #)"; ObjectID = "vpj-16-rMU"; */
+"vpj-16-rMU.text" = "Agregue la referencia después de la puntuación. (Apellido # de página)";
+
+/* Class = "UITabBarItem"; title = "Reference"; ObjectID = "w1y-c1-w1e"; */
+"w1y-c1-w1e.title" = "Referencia";
+
+/* Class = "UILabel"; text = "Set Title Of Paper To:"; ObjectID = "wGR-Xk-7i4"; */
+"wGR-Xk-7i4.text" = "Establecer el título del papel en:";
+
+/* Class = "UITextView"; text = "Begin typing the summary of your key points of your research."; ObjectID = "wJW-yp-ncO"; */
+"wJW-yp-ncO.text" = "Empiece a escribir el resumen de los puntos clave de su investigación.";
+
+/* Class = "UINavigationItem"; title = "Select Template"; ObjectID = "wnz-hM-sJQ"; */
+"wnz-hM-sJQ.title" = "Seleccionar plantilla";
+
+/* Class = "UINavigationItem"; title = "Select Template"; ObjectID = "wt7-WL-xHn"; */
+"wt7-WL-xHn.title" = "Seleccionar plantilla";
+
+/* Class = "UITextView"; text = "Set an extra line space after the blocked quote"; ObjectID = "wvO-JM-nrS"; */
+"wvO-JM-nrS.text" = "Establecer un espacio de línea adicional después de la cotización bloqueada";
+
+/* Class = "UILabel"; text = "Cross-price Elasticity of Demand"; ObjectID = "ybH-dN-l7r"; */
+"ybH-dN-l7r.text" = "Cross-price Elasticity of Demand";
+
+/* Class = "UILabel"; text = "Times New Roman"; ObjectID = "yyS-Ui-RvD"; */
+"yyS-Ui-RvD.text" = "Times New Roman";
+
+/* Class = "UITextField"; placeholder = "Research Paper Title"; ObjectID = "zih-Qq-hnb"; */
+"zih-Qq-hnb.placeholder" = "Título del artículo de investigación";
+
+/* Class = "UITabBarItem"; title = "Journal"; ObjectID = "zjG-jY-01D"; */
+"zjG-jY-01D.title" = "diario";
+
+/* Class = "UILabel"; text = "Set Header To:"; ObjectID = "zlY-ov-AVL"; */
+"zlY-ov-AVL.text" = "Establecer encabezado en:";
